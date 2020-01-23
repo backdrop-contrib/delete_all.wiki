@@ -13,7 +13,10 @@ Delete all nodes, nodes of a specific content type or users.
  - `drush delete-all post` - Delete all post nodes.
  - `drush delete-all all` - Delete nodes of all types.
  - `drush delete-all --reset` - Delete nodes of all types, and reset node, revision and comment counters.
- - `drush delete-all users` - Delete users.
+ - `drush delete-all users` - Delete all users.
+ - `drush delete-all users --role` - Delete all users of a role you will select in the next step.
+ - `drush delete-all users --role norole` - Delete all users with no role.
+ - `drush delete-all users --role editor` - Delete all users with the editor role.
 
 ### Options:
 
